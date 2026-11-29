@@ -38,5 +38,34 @@ public void reverse_traversal(int []a){
         }
 
     }
+    public void shift_left_delete(int []a, int index){
+    if(index<0 || index>=a.length)
+            System.out.println("Index not found");
+    else {
+            for (int i = index; i < a.length - 1; i++)
+                a[i] = a[i + 1];
+            a[a.length - 1] = Integer.MIN_VALUE;
+        }
+
+    }
+
+ public int linearSearch(int []a, int svalue){
+    for(int i=0; i<a.length; i++){
+        if(svalue==a[i])
+            return i;
+
+    }
+    return -1;
+ }
+
+
+
+
+
+
+
+    
+
+
 
 }
