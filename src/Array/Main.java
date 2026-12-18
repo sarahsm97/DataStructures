@@ -7,6 +7,7 @@ public class Main {
         Arrayss arr=new Arrayss();
 //        int []numbers=new int[5];
 
+
         int []numbers2={2,6,38,7,9};
 
         int result=arr.linearSearch(numbers2,7);
